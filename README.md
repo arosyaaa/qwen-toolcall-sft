@@ -2,7 +2,7 @@
 
 一个面向初学者的 **Function Call / Tool Calling SFT 微调学习项目**。
 
-本项目使用 `Qwen/Qwen2.5-1.5B-Instruct` 作为默认模型，基于 **Transformers Trainer + PEFT/LoRA** 完成工具调用监督微调。项目目标不是训练一个最强模型，而是用尽量简洁的代码，帮助学习者完整理解：
+本项目使用 `Qwen/Qwen2.5-1.5B-Instruct` 作为基础模型，基于 **Transformers Trainer + PEFT/LoRA** 完成工具调用监督微调。项目目标是用尽量简洁的代码，帮助学习者完整理解：
 
 ```text
 数据集加载 → 工具调用数据转换 → assistant-only labels → LoRA 训练 → SwanLab 观察 → 工具调用测试
