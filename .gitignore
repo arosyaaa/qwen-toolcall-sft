@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+venv/
+conda-env/
+
+# Model weights and training outputs
+weights/
+output/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+logs/
+wandb/
+swanlog/
+swanlab/
+
+# System files
+.DS_Store
+Thumbs.db
